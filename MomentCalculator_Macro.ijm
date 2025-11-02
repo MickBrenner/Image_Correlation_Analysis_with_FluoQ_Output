@@ -1,0 +1,1 @@
+run("Moment Calculator", "image_name total_mass x_centre y_centre x_variance y_variance xy_covariance x_skewness y_skewness x_kurtosis y_kurtosis orientation elongation cutoff=0.0000 scaling=1.0000");
